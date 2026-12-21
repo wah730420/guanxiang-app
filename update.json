@@ -2,7 +2,7 @@
     "versionName":  "1.9.8",
     "versionCode":  20,
     "apk":  "guanxiang-v1.9.8.apk",
-    "size":  299973,
-    "sha256":  "7acf2d1040b706cd6eb97afde1114aaa20b408e976aed7687f767bb9ed0568de",
+    "size":  295877,
+    "sha256":  "ee29324ee63c0438815d56b35db3817463a9c701e4c982aa2953077a71e7ffd6",
     "notes":  "v1.9.8：按用户要求移除命盘屏、排生辰、四柱/八字与真太阳时等命理功能，只保留六爻（起卦、专业细读、卦例簿、万年历与公网更新）。"
 }
