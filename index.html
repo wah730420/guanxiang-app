@@ -73,7 +73,7 @@
 <div class="wrap">
   <div class="kicker">GUAN XIANG · ANDROID</div>
   <h1>观象<small>离线六爻起卦 · 四柱命盘 · 万年历</small></h1>
-  <p class="lead">夜墨版界面：宣纸纤维托底、楷体标题，起卦与排盘全部在本机算，不联网、不上传出生数据。</p>
+  <p class="lead">夜墨版界面：宣纸纤维托底、楷体标题，起卦与排盘全部在本机算，不上传出生数据（仅「检查更新」会访问网络）。</p>
 
   <div class="card">
     <div class="meta"><span>v1.9.7</span><span>413 KB</span></div>
@@ -85,10 +85,10 @@
   <div class="card">
     <h2>怎么装</h2>
     <ol>
-      <li>手机和电脑连<b>同一个 Wi-Fi</b>；</li>
-      <li>电脑上运行 <b>start-download-server.ps1</b>；</li>
-      <li>手机打开服务显示的局域网地址，回到这一页；</li>
-      <li>点「下载观象」，按系统提示允许安装未知来源应用。</li>
+      <li>点上面的「下载观象」，下载 <b>guanxiang-v1.9.7.apk</b>；</li>
+      <li>微信 / QQ 内置浏览器若拦截下载，点右上角「在浏览器打开」或换系统浏览器；</li>
+      <li>下载完成后点开安装包，按系统提示允许「安装未知应用」；</li>
+      <li>装好后，「我的 → 检查更新」会从公网检查后续版本，不需连接电脑。</li>
     </ol>
   </div>
 
@@ -107,11 +107,11 @@
   <p class="note" id="pageAddr"></p>
 </div>
 <script>
-  /* 把当前访问地址显示出来，方便手机端确认是否连到了同一台电脑 */
+  /* 把当前访问地址显示出来，方便确认打开的是哪个下载页 */
   (function () {
     var node = document.getElementById('pageAddr');
     if (node && location.protocol.indexOf('http') === 0) {
-      node.textContent = '本页地址：' + location.origin + '/';
+      node.textContent = '本页地址：' + location.href;
     }
   })();
 </script>
