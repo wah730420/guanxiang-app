@@ -1,0 +1,8 @@
+{
+    "versionName":  "1.9.7",
+    "versionCode":  19,
+    "apk":  "guanxiang-v1.9.7.apk",
+    "size":  423178,
+    "sha256":  "32425e0681ef42ec8cc88dc6506ef09c266d2f1428381216ae33c61090706e0c",
+    "notes":  "v1.9.7 发布公网：下载页与更新源迁到 GitHub Pages，手机不再需要和电脑同一 Wi-Fi 才能检查更新。保留 v1.9.6 的修复：手动点「检查更新」会立刻提示，检查结果用弹窗明确告知。以后发新版只需更新这个公网页面与 update.json。"
+}
